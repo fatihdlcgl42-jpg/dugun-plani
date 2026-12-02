@@ -1,28 +1,28 @@
 {
   "source": "Truncgil Finans",
-  "sourceUrl": "https://finans.truncgil.com/v4/today.json",
-  "sourceDate": "2026-12-01T09:52:01+03:00",
-  "updated": "2026-12-01T06:52:47+00:00",
+  "sourceUrl": "https://finance.truncgil.com/api/today.json",
+  "sourceDate": "2026-12-02T07:28:03+03:00",
+  "updated": "2026-12-02T04:28:35+00:00",
   "items": {
     "ceyrek": {
-      "buy": 9850.0,
-      "sell": 10041.0
+      "buy": 9754.0,
+      "sell": 9953.0
     },
     "yarim": {
-      "buy": 19700.0,
-      "sell": 20144.0
+      "buy": 19507.0,
+      "sell": 19966.0
     },
     "tam": {
-      "buy": 39279.0,
-      "sell": 39861.0
+      "buy": 38894.0,
+      "sell": 39510.0
     },
     "gram": {
-      "buy": 5955.86,
-      "sell": 5956.87
+      "buy": 5882.02,
+      "sell": 5883.06
     },
     "bilezik22": {
-      "buy": 5497.09,
-      "sell": 5697.7
+      "buy": 5443.07,
+      "sell": 5647.11
     }
   }
 }
