@@ -1,8 +1,8 @@
 {
   "source": "Truncgil Finans",
   "sourceUrl": "https://finans.truncgil.com/v4/today.json",
-  "sourceDate": "2026-12-27T10:13:01+03:00",
-  "updated": "2026-12-27T07:13:20+00:00",
+  "sourceDate": "2026-12-27T17:35:01+03:00",
+  "updated": "2026-12-27T14:35:47+00:00",
   "items": {
     "ceyrek": {
       "buy": 9845.0,
