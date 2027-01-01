@@ -1,8 +1,8 @@
 {
   "source": "Truncgil Finans",
   "sourceUrl": "https://finans.truncgil.com/v4/today.json",
-  "sourceDate": "2027-01-01T03:34:01+03:00",
-  "updated": "2027-01-01T00:34:07+00:00",
+  "sourceDate": "2027-01-01T11:17:01+03:00",
+  "updated": "2027-01-01T08:17:33+00:00",
   "items": {
     "ceyrek": {
       "buy": 9758.0,
@@ -17,8 +17,8 @@
       "sell": 39475.0
     },
     "gram": {
-      "buy": 5961.11,
-      "sell": 5964.63
+      "buy": 5960.36,
+      "sell": 5963.62
     },
     "bilezik22": {
       "buy": 5462.65,
